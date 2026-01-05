@@ -12,9 +12,10 @@
 [project-url]:https://github.com/Jonas-Nicodemus/klap/
 [docs-shield]:https://img.shields.io/badge/docs-online-blue.svg?style=for-the-badge
 [docs-url]:https://jonas-nicodemus.github.io/klap/
+[simax-url]:https://doi.org/10.1137/25M1724432
 
 # KLAP: KYP Lemma based low-rank approximation for $\mathcal{H}_2$-optimal passivation
-This repository contains the code for the paper [KLAP: KYP Lemma based low-rank approximation for H2-optimal passivation][arxiv-url].
+This repository contains the code for the paper [KLAP: KYP Lemma based low-rank approximation for H2-optimal passivation][simax-url].
 
 <!-- TABLE OF CONTENTS -->
 <details open="open">
@@ -30,11 +31,11 @@ This repository contains the code for the paper [KLAP: KYP Lemma based low-rank 
 
 ## Citing
 If you use this project for academic work, please consider citing our
-[publication][arxiv-url]:
+[publication][simax-url]:
 
     J. Nicodemus, M. Voigt, S. Gugercin, and B. Unger
     KLAP: KYP Lemma based low-rank approximation for $\mathcal{H}_2$-optimal passivation
-    ArXiv e-print 2501.05178, 2025.
+    SIAM J. Matrix Anal. Appl., 47:1-24, 2026.
 
 ## Installation
 This code base is using the [Julia Language](https://julialang.org/) and
@@ -76,10 +77,10 @@ Furthermore, an [`example.ipynb`](https://github.com/Jonas-Nicodemus/klap/tree/m
 Distributed under the MIT License. See `LICENSE` for more information.
 
 ## Contact
-Jonas Nicodemus - jonas.nicodemus@simtech.uni-stuttgart.de
+Jonas Nicodemus - jonas.nicodemus@icloud.com
 
 Matthias Voigt - matthias.voigt@fernuni.ch\
 Serkan Gugercin - gugercin@vt.edu\
-Benjamin Unger - benjamin.unger@simtech.uni-stuttgart.de
+Benjamin Unger - benjamin.unger@kit.edu
 
 Project Link: [https://github.com/Jonas-Nicodemus/klap][project-url]
